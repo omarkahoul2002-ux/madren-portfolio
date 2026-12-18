@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="school_app_logo_final.svg" alt="Madren Logo" width="180">
+</p>
 
 # Madren — School Management Platform
 

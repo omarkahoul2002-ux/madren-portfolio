@@ -6,6 +6,37 @@
 
 Madren is a web-based school management application developed to simplify everyday educational administration and reduce manual record-keeping.
 
+
+## Application Showcase
+
+The following screenshots demonstrate Madren using Westhaven Academy, a fictional school with synthetic demonstration data. No real school or student records are displayed.
+
+### Dashboard
+![Dashboard](01-dashboard.png)
+
+### Student Profiles
+![Student Profiles](02-student-profiles.png)
+
+### Attendance Management
+![Attendance Management](03-attendance.png)
+
+### Group Management
+![Group Management](04-group-management.png)
+
+### Schedule Editor
+![Schedule Editor](05-schedule-editor.png)
+
+### Access Control
+![Access Control](06-access-control.png)
+
+### Yearly Report
+![Yearly Report](07-yearly-report.png)
+
+### Attendance Analytics
+![Attendance Analytics](08-attendance-analytics.png)
+
+
+
 ## Core Features
 
 - Student records and attendance management
